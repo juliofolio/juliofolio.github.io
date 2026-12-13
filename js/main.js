@@ -74,9 +74,20 @@ const proyectos = {
         titulo: 'Rotulación de fachadas',
         carpeta: 'assets/proyectos/fachadas/',
         imagenes: [
-            'fachada-01.jpg',
-            'fachada-02.jpg',
-            'fachada-03.jpg'
+            'fachada01.png',
+            'fachada02.png',
+            'fachada03.png',
+            'fachada04.png',
+            'fachada05.png',
+            'fachada06.png',
+            'fachada07.png',
+            'fachada08.png',
+            'fachada09.png',
+            'fachada10.png',
+            'fachada11.png',
+            'fachada12.png',
+
+
         ]
     },
 
