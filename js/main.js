@@ -96,12 +96,16 @@ const proyectos = {
         titulo: 'Letras corpóreas y señalética',
         carpeta: 'assets/proyectos/letras-senaleticas/',
         imagenes: [
-            'letras-01.jpg',
-            'letras-02.jpg',
-            'letras-03.jpg',
-            'letras-04.jpg',
-            'letras-05.jpg',
-            'letras-06.jpg',
+            'letras01.webp',
+            'letras02.webp',
+            'letras03.webp',
+            'letras04.webp',
+            'letras05.webp',
+            'letras06.webp',
+            'letras07.webp',
+            'letras08.webp',
+        
+
 
         ]
     },
@@ -111,12 +115,11 @@ const proyectos = {
         titulo: 'Impresión gran formato',
         carpeta: 'assets/proyectos/gran-formato/',
         imagenes: [
-            'impresion-01.jpg',
-            'impresion-02.jpg',
-            'impresion-03.jpg',
-            'impresion-04.jpg',
-            'impresion-05.jpg',
-            'impresion-06.jpg',
+            'impresion01.webp',
+            'impresion02.webp',
+            'impresion03.webp',
+            'impresion04.webp',
+            'impresion05.webp',
         ]
     },
 

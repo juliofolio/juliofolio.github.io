@@ -2754,3 +2754,13 @@ body {
     }
 
 }
+
+@media (max-width: 768px) {
+  .galeria-slide img {
+    width: 100%;
+    height: auto;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 16px;
+  }
+}
