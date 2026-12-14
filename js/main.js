@@ -104,9 +104,6 @@ const proyectos = {
             'letras06.webp',
             'letras07.webp',
             'letras08.webp',
-        
-
-
         ]
     },
 
